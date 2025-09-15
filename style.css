@@ -1,70 +1,103 @@
 body {
-  margin: 0px ;
-  font-family: Arial, sans-serif;
-  background-color: #e6f7ff;
-  color: #023033;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: rgb(255, 255, 255);
 }
 
-nav {
-  display: flex ;
-  justify-content: space-between;
-  align-items: center;
-  background-color: #0f5f6f;
-  padding: 10px 20px;
-  color: white;
+#home {
+    background: url('img1.jpg') no-repeat center center;
+    background-size: cover;
+    height: 500px;
+    position: relative;
 }
 
-nav h1 {
-  margin: 0px;
-  font-size: 20px;
+.banner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(255, 207, 223);       
+    font-size: 60px;      
+    font-weight: bold;    
+    text-align: center; 
+    -webkit-text-stroke-width: 01px;
+    -webkit-text-stroke-color: black;
 }
-
-nav ul {
-  list-style: none;
-  display: flex;
-  gap: 15px;
-  margin: 0px;
-  padding: 0px;
-}
-
-nav a {
-  color: rgb(255, 255, 255);
-  text-decoration: none;
-  font-weight: bold;
-}
-
 header {
-  text-align: center;
-  padding: 40px 20px;
-  background-color: #bfefff;
+    
+    background-color: black;
+    border: rgb(255, 255, 255);
+    padding: 10px 10px;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+nav ul li a {
+    color: rgb(252, 197, 255);
+    text-decoration: none;
+}
+#contato{
+    color: red;
+}
+.cartao{
+    border: 5px solid rgb(255, 0, 85);
+    border-radius: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    display: inline-block;
+    width: 1930px;
+    height: 1600px;
+    text-align: center;
+    color: black ;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 2px 2px 8px black;
+}
+.cartao h3 {
+    font-size: 60px;
+}
+.cartao p {
+    padding-left: 100px;
+    padding-right: 100px;
+    font-size: 25px;
+}
+.cartao:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgb(255, 255, 255);
+}
+.iframe {
+    padding-top: 100px;
 }
 
-.cards {
-  display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
-  justify-content: center;
+.cards{
+    margin-top: 100px;
+    border: 1px solid #ff0000;
+    border-radius: 20px;
+    display: inline-block;
+    width: 500px;
+    height: 600px;
+    text-align: center;
+    color: black ;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 2px 2px 8px rgb(255, 0, 0);
 }
-
-.card {
-  background-color: white;
-  border-radius: 8px;
-  padding: 20px;
-  width: 250px;
-  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
-  transition: transform 0.2s;
+.cards:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgb(193, 176, 137);
 }
-.card h3 {
-  color: #0f5f6f;
-}
-.card:hover {
-  transform: scale(1.05);
-}
-
 footer {
   text-align: center;
   padding: 15px;
-  background-color: #0f5f6f;
-  color: white;
+  background-color: #000000;
+  color: rgb(0, 0, 0);
   margin-top: 20px;
 }
